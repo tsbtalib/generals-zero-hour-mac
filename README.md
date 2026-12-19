@@ -1,94 +1,76 @@
-<p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/en/5/5e/C%26C_Generals_Zero_Hour_cover.jpg" alt="C&C Generals Zero Hour" width="250"/>
-</p>
+<div align="center">
 
-<h1 align="center">🎖️ C&C: Generals Zero Hour — Mac Installer</h1>
+# 🎖️ Command & Conquer: Generals — Zero Hour for Mac
 
-<p align="center">
-  <strong>Play Command & Conquer: Generals Zero Hour natively on your Mac</strong><br/>
-  No emulation. No Wine. No Rosetta. Just install and play.
-</p>
+### Play the classic RTS **natively on Apple Silicon** 🍎
 
-<p align="center">
-  <a href="https://github.com/tsbtalib/generals-zero-hour-mac/releases/latest">
-    <img src="https://img.shields.io/badge/⬇️_Download-Installer_.pkg-blue?style=for-the-badge&logoColor=white" alt="Download"/>
-  </a>
-  <img src="https://img.shields.io/badge/Platform-macOS_Apple_Silicon-black?style=for-the-badge&logo=apple&logoColor=white" alt="macOS"/>
-  <img src="https://img.shields.io/github/downloads/tsbtalib/generals-zero-hour-mac/total?style=for-the-badge&label=Downloads&color=green" alt="Downloads"/>
-</p>
+![Platform](https://img.shields.io/badge/platform-macOS-black?logo=apple)
+![Chip](https://img.shields.io/badge/Apple%20Silicon-M1%20→%20M4-blue)
+![Native](https://img.shields.io/badge/Rosetta-not%20needed-brightgreen)
+![Size](https://img.shields.io/badge/installer-1.6%20GB-orange)
+
+[**⬇️ DOWNLOAD THE INSTALLER**](https://github.com/tsbtalib/generals-zero-hour-mac/releases/latest)
+
+</div>
 
 ---
 
-## ✨ What Is This?
+## ✨ What is this?
 
-A one-click `.pkg` installer that sets up **C&C: Generals Zero Hour** on macOS, powered by the [GeneralsX](https://github.com/AO-Yumi/GeneralsX) engine. It runs natively on Apple Silicon — no emulation layers, no performance hacks, just the full game at full speed.
+A **one-click macOS installer** for *C&C Generals: Zero Hour* built on the [GeneralsX](https://github.com/fbraz3/GeneralsX) engine port.
+No Wine, no Rosetta, no virtual machine, just double-click and play. 🚀
 
-## 🚀 Features
+## 📦 What's inside
 
-- 🍎 **Native Apple Silicon** — runs directly on M1 / M2 / M3 / M4
-- 📦 **One-click installer** — standard macOS `.pkg`, nothing to configure
-- 🛡️ **Saves preserved** — re-run the installer anytime to update without losing progress
-- ⚡ **Full performance** — no Wine, no Rosetta, no CrossOver
-- 🎮 **Companion tool app** — included for tweaks and performance presets
+| | Feature |
+|---|---|
+| 🎮 | **Generals Zero Hour.app**: the game, running natively on M-series Macs |
+| 🛠️ | **Generals ZeroHour Tool.app**: a SwiftUI companion app for settings |
+| ⚡ | **Performance presets**: smooth 8-player games, no lag |
+| 🖥️ | **Real-pixel resolutions**: sharp on Retina displays (e.g. 2880×1800) |
+| 🗺️ | **Custom map packs**: a huge collection of maps, organized into packs |
+| 💰 | **Live Game tools**: in-game cash boost for fun (offline only) |
+| 💾 | **Saves preserved**: updating never deletes your progress |
 
-## 📥 Download & Install
+## 🚀 Install in 4 steps
 
-1. Go to the [**Releases**](https://github.com/tsbtalib/generals-zero-hour-mac/releases/latest) page
-2. Download **`Generals Zero Hour Installer.pkg`**
-3. Double-click the `.pkg` and follow the steps
-4. Launch **Generals Zero Hour** from your Applications folder 🎉
-
-> 💡 **Tip:** If macOS says the app is from an unidentified developer, go to **System Settings → Privacy & Security** and click **Open Anyway**.
+1. ⬇️ Go to the [**Releases**](https://github.com/tsbtalib/generals-zero-hour-mac/releases/latest) page and download **`Generals.Zero.Hour.Installer.pkg`**
+2. 🖱️ Double-click the file (if macOS blocks it: **right-click → Open**)
+3. ✅ Follow the installer steps
+4. 🎉 Open **Generals Zero Hour** from your **Applications** folder
 
 ## 💻 Requirements
 
-| | Requirement |
-|---|---|
-| 🖥️ **Mac** | Apple Silicon (M1 or later) |
-| 🍏 **macOS** | Recent macOS on Apple Silicon |
-| 💾 **Disk** | ~2 GB free space |
+- 🍎 Mac with **Apple Silicon** (M1, M2, M3, M4 or newer)
+- 💽 About **4 GB** of free disk space
+- 🖥️ A recent version of macOS
 
-## 📁 File Locations
+## 🔄 Updating
 
-| What | Where |
+Just download and run the newest `.pkg` from [Releases](https://github.com/tsbtalib/generals-zero-hour-mac/releases). Your **saves and options are kept**. 💾
+
+## 📁 Where are my files?
+
+| What | Location |
 |---|---|
 | 🎮 Game app | `/Applications/Generals Zero Hour.app` |
 | 🛠️ Tool app | `/Applications/Generals ZeroHour Tool.app` |
-| 💾 Saves & settings | `~/Library/Application Support/GeneralsX/GeneralsZH` |
+| 💾 Saves & options | `~/Library/Application Support/GeneralsX/GeneralsZH` |
 
-## ❓ FAQ
+## ❓ Troubleshooting
 
-<details>
-<summary><strong>Can I play online / multiplayer?</strong></summary>
-Online play has not been tested with this installer. Skirmish and the included tools work fully offline.
-</details>
+- 🔒 **"Can't be opened" warning**: right-click the `.pkg` → **Open** → **Open**.
+- 🐌 **Lag in big games**: open the Tool app and pick a lower **Performance preset**.
+- 🔍 **Blurry picture**: set the resolution in real pixels (not points) in the Tool app.
 
-<details>
-<summary><strong>How do I update?</strong></summary>
-Just download and run the latest <code>.pkg</code> from Releases. Your saves are kept.
-</details>
+## ⚖️ Disclaimer
 
-<details>
-<summary><strong>Does it work on Intel Macs?</strong></summary>
-This build targets Apple Silicon. Intel Macs are not supported.
-</details>
+This is a fan-made, non-commercial project and is **not affiliated with EA**. 
+You need to own a legitimate copy of *Command & Conquer: Generals – Zero Hour*. 
+All trademarks belong to their respective owners.
 
-<details>
-<summary><strong>The game looks blurry / low resolution</strong></summary>
-Make sure in-game resolution matches your display's native pixels (e.g. 2880×1800 for a 14" MacBook Pro), not the scaled resolution.
-</details>
+<div align="center">
 
-## ⚠️ Disclaimer
+⭐ **Like it? Give the repo a star so other Mac players can find it!** ⭐
 
-This installer is a convenience wrapper. You must own a legitimate copy of **Command & Conquer: Generals Zero Hour** to use it. All game assets and trademarks belong to Electronic Arts.
-
-## 🌟 Credits
-
-- [**GeneralsX**](https://github.com/AO-Yumi/GeneralsX) — the engine that makes it all possible
-- **EA / Westwood** — for creating the legendary C&C series
-
----
-
-<p align="center">
-  <strong>⭐ Star this repo if it helped you get Generals running on your Mac!</strong>
-</p>
+</div>

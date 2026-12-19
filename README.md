@@ -5,7 +5,7 @@
 ### Play the classic RTS **natively on Apple Silicon** 🍎
 
 ![Platform](https://img.shields.io/badge/platform-macOS-black?logo=apple)
-![Chip](https://img.shields.io/badge/Apple%20Silicon-M1%20→%20M4-blue)
+![Chip](https://img.shields.io/badge/Apple%20Silicon-M1%20and%20newer-blue)
 ![Native](https://img.shields.io/badge/Rosetta-not%20needed-brightgreen)
 ![Size](https://img.shields.io/badge/installer-1.6%20GB-orange)
 
@@ -41,7 +41,7 @@ No Wine, no Rosetta, no virtual machine, just double-click and play. 🚀
 
 ## 💻 Requirements
 
-- 🍎 Mac with **Apple Silicon** (M1, M2, M3, M4 or newer)
+- 🍎 Mac with **Apple Silicon** (M1 and newer)
 - 💽 About **4 GB** of free disk space
 - 🖥️ A recent version of macOS
 

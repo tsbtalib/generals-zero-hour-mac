@@ -45,7 +45,7 @@ A one-click `.pkg` installer that sets up **C&C: Generals Zero Hour** on macOS, 
 | | Requirement |
 |---|---|
 | 🖥️ **Mac** | Apple Silicon (M1 or later) |
-| 🍏 **macOS** | Ventura 13.0 or later recommended |
+| 🍏 **macOS** | Recent macOS on Apple Silicon |
 | 💾 **Disk** | ~2 GB free space |
 
 ## 📁 File Locations
@@ -60,7 +60,7 @@ A one-click `.pkg` installer that sets up **C&C: Generals Zero Hour** on macOS, 
 
 <details>
 <summary><strong>Can I play online / multiplayer?</strong></summary>
-Yes — the GeneralsX engine supports online play through GameRanger or direct LAN.
+Online play has not been tested with this installer. Skirmish and the included tools work fully offline.
 </details>
 
 <details>
